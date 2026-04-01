@@ -1,0 +1,5 @@
+print("---------- FICHA ESCOLAR ----------")
+print("\tEtec")
+print("\tWashington")
+print("\t2- DS")
+print("-----------------------------------")
